@@ -1,0 +1,181 @@
+body{   /* Aquí especificarem que el fons de la pàgina es vegi groga*/
+    
+    background-color: rgb(17, 148, 17);
+    font-family: Verdana, Arial, sans-serif; font-size: 1em;
+
+}
+
+#header{
+
+    display: flex;flex-direction: row;
+    margin: 50px;
+    margin-top: auto;
+    margin-bottom: 10px;
+    
+   
+}
+
+nav {
+    
+    font-size: 40px;
+    padding: 20px;
+    margin-left: 600px;
+}
+
+nav a{
+    
+    justify-content: center;
+    margin: 50px;
+    padding: 5px;
+}
+
+a:link{ /*aixo es quan el link no ha sigut seleccionat, cosa que poso el text-decoration:none
+    per a treure el subratllat que ve per defecte amb els links*/
+
+    color: white;
+    text-decoration: none;
+    
+}
+
+a:visited{ /*quan el link ja ha sigut visitat*/
+    color: white;
+}
+
+a:hover{ /*quan paso el ratoli per lo link com es veura, aplico el color de la base del text*/
+    box-shadow: 10px 5px 10px 5px rgba(70, 59, 59, 0.863);
+  
+}
+
+.imatgePrincipal{
+    width: 100%;
+    height: 700px;
+    background: url(img/casa_encantada.jpg) no-repeat center;
+    background-size:cover; /* en aixo fico el borde de baix gris */
+    border-top: 15px solid gray; /* creo un borde de dalt de la imatge gris*/
+    background-color: gray;
+    
+    
+ 
+}
+
+.imatgePrincipal h1{
+    margin-left: 2px;
+    padding: 5px;
+    color: red;
+    font-weight: bolder;
+    font-size:4em
+}
+
+.imatgePrincipal h2{
+    margin-left: 2px;
+    padding: 5px;
+    color: red;
+    font-weight: bolder;
+    font-size: 2em;
+}
+
+
+footer{
+    
+    bottom:0;
+    
+}
+
+#generalArticle{
+    width: 100%;
+    min-height: 700px;
+    background-size:cover; 
+    background-color: rgb(228, 222, 222);
+    border-bottom: 50px;
+    
+}
+#generalArticle h1{
+    padding: 40px;
+    font-weight: normal;
+    
+}
+
+#generalArticle span{
+    
+    font-size: 50px;
+    color: blue;
+    font-weight: bolder;
+}
+
+
+    
+    
+table {
+    margin: 0 auto;
+    height: 70px;
+    width: 40%;
+    text-align: center;
+    background: rgb(232, 233, 235);
+    border-radius: 40px;
+
+    
+
+}
+
+td, th {
+    border-radius: 40px;
+    border-bottom: 1px solid #8e8fdb;
+    padding: 6px 16px;
+    text-align: center;
+}
+
+.fons {
+   background: rgb(109, 141, 201);
+}
+
+#formularicomplet{
+    max-width: 800px;
+    margin: 20px auto 30px auto;
+    background: rgb(255, 253, 253);
+    padding: 50px;
+    border-radius: 40px;
+    box-shadow:10 0 10px rgba(0,0,0,0.1);
+}
+
+#formularicomplet input {
+    
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #dad4d4;
+    margin-top: 6px;
+    margin-bottom: 15px;
+}
+
+#habs{
+    margin-top: 40px;
+    margin-left: 20px;
+    padding-top: 10px;
+}
+
+#formularicomplet label {
+    font-weight: bolder;
+    margin-top: 12px;
+    
+}
+
+#formularicomplet h3 {
+    font-weight: bolder;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    
+}
+
+#formularicomplet li {
+    font-weight: bolder;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    
+}
+
+small{
+    font-weight: bold;
+    font-style: italic;
+    color: red;
+}

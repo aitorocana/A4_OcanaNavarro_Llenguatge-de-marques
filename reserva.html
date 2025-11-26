@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Hotel terror</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="generalReserva">
+        <div id="header">
+            <header>
+            <img src="img/estrelles.jpg" alt="Logo Hotel 4 estrelles">
+            </header>
+             <div id="nav">
+            <nav>   <!--el link amb el anchor podrà mostrar cada pagina linekada amb la navegació-->                
+                <a href="index.html">Inicio</a>
+                <a href="precios.html">Precios</a>
+                <a href="reserva.html">Reserva</a>
+            </nav>
+        </div>
+        </div>
+       
+             
+        <article id="generalArticle">
+            <h1>Reserve su habitación en Hotel Terror</h1> 
+
+            <div id="formularicomplet">
+                
+                <section>
+                    <h2>Formulari de Contacte</h2>
+                    
+                    <form id="formulari" action="#" method="post">
+
+                    <h3>Dades personals:</h3>
+                    
+                    <label for="Tractament">Tractament: </label>
+                    <input type="text" list="Tractament" tabindex="2" >
+                    <datalist id="Tractament"> 
+                        <option label="Sr" value="Senyor">
+                        <option label="Sra" value="Senyora">
+                        <option label="Srta" value="Senyoreta">
+                    </datalist>
+
+                    <ul>
+                        <li>
+                            <label for="nom">Nom: </label>
+                            <input type="text" name="nom" id="nom" required placeholder="Nom i Cognoms"
+                            tabindex="2" />
+                        
+                        </li>
+                        <li>
+                            <label for="telefon">Telèfon: </label>
+                            <input type="tel" pattern="[0-9]" name="telefon" id="telefon" value=""
+                            tabindex="2" required/>
+                        </li>
+                        <li>
+                            <label for="mail">Correu electrònic: </label>
+                            <input type="email" placeholder="usuari@correu.com"id="mail" name="mail" required>
+                            <label for="confirmacio mail">Confirma el correu electrònic: </label>
+                            <input type="email" id="confirmacio mail" name="confirmacio mail" required>
+                        </li>
+                        <li>
+                            <label for="Contrasenya" aria-describedby="restriccion">Contrasenya:</label> 
+                            <input type="password" name="Contrasenya"id="Contrasenya" required/>
+                        </li>
+                    </ul>
+                    <h3>Dades de la reserva: </h3> 
+
+                    <label for="numero"> Número de persones que hi haurà a la reserva </label>
+                    <input type="number" min="1" max="4" required>
+                    
+                    <li>Seleccioni el tipus d'habitació desitjat</li>
+                    <ul>
+                        <li><label for="individual">Habitació individual<img src="img/individual.png" id="habs"></label> 
+                        <input type="radio" name="habitacions"  required></li>
+                        <li><label for="doble">Habitació doble <img src="img/doble.png" id="habs"></label> 
+                        <input type="radio" name="habitacions"  required></li>
+                        <li><label for="doble superior">Habitació doble superior <img src="img/doble.png" id="habs"></label> 
+                        <input type="radio" name="habitacions"   required></li>
+                        <li><label for="triple">Habitació triple <img src="img/triple.png" id="habs"></label> 
+                        <input type="radio" name="habitacions"  required></li>
+                    </ul>
+
+                    <li>Data d'entrada i sortida</li>
+                    <ul>
+                        <li><label for="entrada">Entrada: </label>
+                        <input type="date" required min="2025-11-25"></li>
+                        <li><label for="sortida">Sortida: </label>
+                        <input type="date" required min="2025-11-26"></li>
+                    </ul>
+                    <label for="Peticions">Peticions especials:</label>
+                    <select name="peticions" id="peticions">
+                        <option value="Nninguna">Ninguna</option>
+                        <option value="llit">Cama supletòria</option>
+                        <option value="cuna">Cuna</option>
+                        <option value="aliments">Minibar</option>
+                    </select>
+                    <small> "Peticions no garantides, lligades a disponibilitat del hotel"</small>
+                    
+                    <li> Dades adicionals</li>
+                    <label for="Parking">Reserva de parking interior:</label>
+                    <select name="parking" id="parking">
+                        <option value="Ninguna">Ninguna</option>
+                        <option value="NO">No</option>
+                        <option value="SI">Sí vull reservar una plaça de parking interior (8€ per nit)</option>
+                    </select>
+                    <small> "Recordem als nostres clients que disposem de parking exterior gratuït </small>
+
+                    <ul> 
+                    <li><label for="harribada"> Hora prevista d'arribada:</label>
+                    <input type="time" id="harribada" name="harribada" required></li>
+                    </ul> 
+                    
+                    <li>Voldrà esmorzar:</li>
+                    <label for="NO">No voldria gaudir d'esmorzar</label>
+                    <input type="radio" name="esmorzar" required />
+                    <label for="SÍ">Sí voldria gaudir d'esmorzar (5€ per dia)</label>
+                    <input type="radio" name="esmorzar" required />
+            
+                    </form>
+                </section>
+            </div>
+        </article> 
+    </div>                                                                                                      
+    <div>
+        <footer> <!-- Els hi creo classes per si en un futur tinc que canviar-los hi algun tipus de tamany o algo-->
+            <p>Actividad realizada por: <strong>Aitor Ocaña Navarro</strong></p>
+            <p>Fotografía de la portada <a href="https://unsplash.com/">Unsplash<a href="https://creativecommons.org/licenses/by-sa/4.0/"> <img src="img/creative-commons.png" alt="copyright"></a></a></p>
+        </footer>
+    </div>   
+
+</body>
+</html>
